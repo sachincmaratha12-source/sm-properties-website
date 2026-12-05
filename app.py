@@ -25,7 +25,7 @@ ALLOWED_PAGES = {
     "assetz-niwa-and-neo.html",
     "godrej-woods.html",
     "brigade-autograph.html",
-    
+    "purva-horizon.html",
 }
 ROOT_ASSETS = {
     "favicon.ico",
